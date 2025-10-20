@@ -1,0 +1,50 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+
+# ---- IDEs and Editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Environment & Secrets ----
+.env
+.env.*
+*.json
+
+# Never commit service account or API keys
+serviceAccountKey.json
+credentials.json
+
+# ---- Uvicorn / FastAPI ----
+*.pid
+*.db
+*.sqlite3
+
+# ---- Coverage / Testing ----
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
